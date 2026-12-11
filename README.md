@@ -1,6 +1,6 @@
-# CS2 Edge Dash helper
+# CS2 HUD Widget helper
 
-Companion helper for the **CS2 Edge Dash** widget for the Corsair Xeneon Edge (iCUE).
+Companion helper for the **CS2 HUD Widget** widget for the Corsair Xeneon Edge (iCUE).
 
 Counter-Strike 2 can send live match data (health, weapons, score, money, bomb state) to a program on your PC. iCUE widgets cannot receive that data directly, so this small helper catches it and hands it to the widget. Nothing leaves your PC: the helper only listens on `127.0.0.1` (this computer), port `3210`.
 
@@ -8,7 +8,7 @@ Counter-Strike 2 can send live match data (health, weapons, score, money, bomb s
 
 - Windows PC with Counter-Strike 2 (Steam)
 - Corsair iCUE 5.x with a Xeneon Edge
-- The CS2 Edge Dash widget
+- The CS2 HUD Widget widget
 
 ## Setup
 
@@ -17,7 +17,7 @@ Counter-Strike 2 can send live match data (health, weapons, score, money, bomb s
    It tries to copy `gamestate_integration_cs2edge.cfg` into Counter-Strike 2 for you. If it says it could not find the game, copy that file by hand into
    `...\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg`.
 3. Restart Counter-Strike 2 once after the config is in place.
-4. In iCUE, add the **CS2 Edge Dash** widget. When iCUE asks to let it reach `127.0.0.1` port `3210`, allow it (iCUE Settings, Widget Access).
+4. In iCUE, add the **CS2 HUD Widget** widget. When iCUE asks to let it reach `127.0.0.1` port `3210`, allow it (iCUE Settings, Widget Access).
 5. Add the widget once for each block you want (Status, Loadout, Score, Money, Objective, Stats) and pick the block in its settings.
 
 ## Troubleshooting
