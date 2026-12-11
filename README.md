@@ -12,7 +12,7 @@ Counter-Strike 2 can send live match data (health, weapons, score, money, bomb s
 
 ## Setup
 
-1. Download **CS2 Edge Helper.zip** from the [latest release](../../releases/latest) and unzip it anywhere.
+1. [Download CS2-Edge-Helper.zip](https://github.com/Carbon310/cs2-edge-dash/raw/main/downloads/CS2-Edge-Helper.zip) and unzip it anywhere.
 2. Double-click **Start CS2 Edge Helper.bat**. A small window opens. Leave it open while you play.
    It tries to copy `gamestate_integration_cs2edge.cfg` into Counter-Strike 2 for you. If it says it could not find the game, copy that file by hand into
    `...\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg`.
